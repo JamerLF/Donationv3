@@ -1,41 +1,31 @@
-# Compiled Lua sources
-luac.out
+# Roblox Studio project ignores
+# Ignore local plugin settings
+*.rbxl.lock
+*.rbxm.lock
+*.rbxmx.lock
+*.rbxmx
+*.rbxlx
+*.rbxl
 
-# luarocks build files
-*.src.rock
-*.zip
-*.tar.gz
+# Ignore temporary backup files
+*.bak
+*.tmp
+*.temp
 
-# Object files
-*.o
-*.os
-*.ko
-*.obj
-*.elf
+# Ignore thumbnails and screenshots
+Thumbs.db
+*.png
+*.jpg
+*.jpeg
 
-# Precompiled Headers
-*.gch
-*.pch
+# Ignore editor cache and logs
+*.log
+*.DS_Store
 
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-*.def
-*.exp
+# Ignore Roblox Studio autosaves
+*.rbxl.autosave
+*.rbxlx.autosave
 
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
+# Ignore local development files/folders
+local_settings/
+saved_sessions/
